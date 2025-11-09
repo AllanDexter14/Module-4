@@ -15,8 +15,8 @@ interface Listing {
 }
 
 const ITEMS_PER_PAGE = 6;
-const MARKETPLACE_PACKAGE_ID = "0xb2c72f01e9297be934c29dcbf62727903532312397d3aa822c69e221d15cbeb5";
-const MARKETPLACE_OBJECT_ID = "0x7544425cb5b8cb54526d0705e8e13decc22863ea11cc069263bf3afe0b58bc4d";
+const MARKETPLACE_PACKAGE_ID = "0x5361a2f507538a29add4596b84ed5f797695a5cd7c6416b95258a3b99f809280";
+const MARKETPLACE_OBJECT_ID = "0xa4e4f3976b98cbdfee96c569b8e24a95066a96fad51c91227e0b94b604eba28e";
 
 // Lock mechanism to prevent multiple purchases
 const purchaseLocks = new Map<string, boolean>();

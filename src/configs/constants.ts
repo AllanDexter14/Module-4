@@ -1,4 +1,4 @@
-export const CONTRACTPACKAGEID = "0xb2c72f01e9297be934c29dcbf62727903532312397d3aa822c69e221d15cbeb5";
+export const CONTRACTPACKAGEID = "0x5361a2f507538a29add4596b84ed5f797695a5cd7c6416b95258a3b99f809280";
 export const CONTRACTMODULENAME = "nft_marketplace";
 export const CONTRACTMODULEMETHOD = {
    mint: "mint_to_sender",
@@ -7,4 +7,4 @@ export const CONTRACTMODULEMETHOD = {
    cancel: "cancel_listing",
    withdrawMarket: "Withdraw_marketplace_fees",
 };
-export const MARKETOBJECTID = "0x3931d1187d5f1896f7aa5ecd07"
+export const MARKETOBJECTID = "0xa4e4f3976b98cbdfee96c569b8e24a95066a96fad51c91227e0b94b604eba28e"

@@ -6,7 +6,7 @@ import {
 } from "@mysten/dapp-kit";
 import { Transaction } from "@mysten/sui/transactions";
 
-const CONTRACT_PACKAGE_ID = "0xb2c72f01e9297be934c29dcbf62727903532312397d3aa822c69e221d15cbeb5";
+const CONTRACT_PACKAGE_ID = "0x5361a2f507538a29add4596b84ed5f797695a5cd7c6416b95258a3b99f809280";
 const CONTRACT_MODULE_NAME = "nft_marketplace";
 
 const CancelListing = () => {

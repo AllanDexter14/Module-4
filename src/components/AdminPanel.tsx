@@ -7,7 +7,7 @@ import {
 import { Transaction } from "@mysten/sui/transactions";
 
 // Use your package constants
-export const CONTRACT_PACKAGE_ID = "0xb2c72f01e9297be934c29dcbf62727903532312397d3aa822c69e221d15cbeb5";
+export const CONTRACT_PACKAGE_ID = "0x5361a2f507538a29add4596b84ed5f797695a5cd7c6416b95258a3b99f809280";
 export const CONTRACT_MODULE_NAME = "nft_marketplace";
 export const CONTRACT_MODULE_METHOD = {
   mint: "mint_to_sender",
@@ -16,7 +16,7 @@ export const CONTRACT_MODULE_METHOD = {
   cancel: "cancel_listing",
   withdrawMarket: "withdraw_marketplace_fees", // Fixed casing to match your contract
 };
-export const MARKET_OBJECT_ID = "0x7544425cb5b8cb54526d0705e8e13decc22863ea11cc069263bf3afe0b58bc4d"; // Your marketplace object ID
+export const MARKET_OBJECT_ID = "0xa4e4f3976b98cbdfee96c569b8e24a95066a96fad51c91227e0b94b604eba28e"; // Your marketplace object ID
 
 const MarketplaceFees: React.FC = () => {
   const suiClient = useSuiClient();
